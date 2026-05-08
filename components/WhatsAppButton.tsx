@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import { useLanguage } from './LanguageProvider';
 
-const WHATSAPP_NUMBER = '50699999999'; // Replace with real number
+const WHATSAPP_NUMBER = '50672013174';
 
 export default function WhatsAppButton() {
   const { t } = useLanguage();

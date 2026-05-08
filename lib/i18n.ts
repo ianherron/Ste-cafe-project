@@ -129,7 +129,7 @@ export const translations = {
       ],
       mapNote: 'Limón Centro, frente al Parque Vargas',
     },
-    whatsapp: { label: 'Reservar' },
+    whatsapp: { label: 'WhatsApp' },
     footer: {
       tagline: 'Café, comunidad y el Caribe.',
       instagram: '@cafeteria_stecafe',
@@ -265,7 +265,7 @@ export const translations = {
       ],
       mapNote: 'Limón Centro, across from Parque Vargas',
     },
-    whatsapp: { label: 'Book' },
+    whatsapp: { label: 'WhatsApp' },
     footer: {
       tagline: 'Coffee, community and the Caribbean.',
       instagram: '@cafeteria_stecafe',
